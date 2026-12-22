@@ -1,0 +1,302 @@
+[
+  {
+    "file": "data\\pages\\book_001.html",
+    "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "title": "A Light in the Attic",
+    "category": "Poetry",
+    "upc": "a897fe39b1053632",
+    "price_gbp": 51.77,
+    "rating": 3,
+    "in_stock": 22
+  },
+  {
+    "file": "data\\pages\\book_002.html",
+    "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+    "title": "Tipping the Velvet",
+    "category": "Historical Fiction",
+    "upc": "90fa61229261140a",
+    "price_gbp": 53.74,
+    "rating": 1,
+    "in_stock": 20
+  },
+  {
+    "file": "data\\pages\\book_003.html",
+    "url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+    "title": "Soumission",
+    "category": "Fiction",
+    "upc": "6957f44c3847a760",
+    "price_gbp": 50.1,
+    "rating": 1,
+    "in_stock": 20
+  },
+  {
+    "file": "data\\pages\\book_004.html",
+    "url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html",
+    "title": "Sharp Objects",
+    "category": "Mystery",
+    "upc": "e00eb4fd7b871a48",
+    "price_gbp": 47.82,
+    "rating": 4,
+    "in_stock": 20
+  },
+  {
+    "file": "data\\pages\\book_005.html",
+    "url": "https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html",
+    "title": "Sapiens: A Brief History of Humankind",
+    "category": "History",
+    "upc": "4165285e1663650f",
+    "price_gbp": 54.23,
+    "rating": 5,
+    "in_stock": 20
+  },
+  {
+    "file": "data\\pages\\book_006.html",
+    "url": "https://books.toscrape.com/catalogue/the-requiem-red_995/index.html",
+    "title": "The Requiem Red",
+    "category": "Young Adult",
+    "upc": "f77dbf2323deb740",
+    "price_gbp": 22.65,
+    "rating": 1,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_007.html",
+    "url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html",
+    "title": "The Dirty Little Secrets of Getting Your Dream Job",
+    "category": "Business",
+    "upc": "2597b5a345f45e1b",
+    "price_gbp": 33.34,
+    "rating": 4,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_008.html",
+    "url": "https://books.toscrape.com/catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html",
+    "title": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+    "category": "Default",
+    "upc": "e72a5dfc7e9267b2",
+    "price_gbp": 17.93,
+    "rating": 3,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_009.html",
+    "url": "https://books.toscrape.com/catalogue/the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992/index.html",
+    "title": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+    "category": "Default",
+    "upc": "e10e1e165dc8be4a",
+    "price_gbp": 22.6,
+    "rating": 4,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_010.html",
+    "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+    "title": "The Black Maria",
+    "category": "Poetry",
+    "upc": "1dfe412b8ac00530",
+    "price_gbp": 52.15,
+    "rating": 1,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_011.html",
+    "url": "https://books.toscrape.com/catalogue/starving-hearts-triangular-trade-trilogy-1_990/index.html",
+    "title": "Starving Hearts (Triangular Trade Trilogy, #1)",
+    "category": "Default",
+    "upc": "0312262ecafa5a40",
+    "price_gbp": 13.99,
+    "rating": 2,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_012.html",
+    "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+    "title": "Shakespeare's Sonnets",
+    "category": "Poetry",
+    "upc": "30a7f60cd76ca58c",
+    "price_gbp": 20.66,
+    "rating": 4,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_013.html",
+    "url": "https://books.toscrape.com/catalogue/set-me-free_988/index.html",
+    "title": "Set Me Free",
+    "category": "Young Adult",
+    "upc": "ce6396b0f23f6ecc",
+    "price_gbp": 17.46,
+    "rating": 5,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_014.html",
+    "url": "https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html",
+    "title": "Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)",
+    "category": "Sequential Art",
+    "upc": "3b1c02bac2a429e6",
+    "price_gbp": 52.29,
+    "rating": 5,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_015.html",
+    "url": "https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html",
+    "title": "Rip it Up and Start Again",
+    "category": "Music",
+    "upc": "a34ba96d4081e6a4",
+    "price_gbp": 35.02,
+    "rating": 5,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_016.html",
+    "url": "https://books.toscrape.com/catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html",
+    "title": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+    "category": "Music",
+    "upc": "deda3e61b9514b83",
+    "price_gbp": 57.25,
+    "rating": 3,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_017.html",
+    "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+    "title": "Olio",
+    "category": "Poetry",
+    "upc": "feb7cc7701ecf901",
+    "price_gbp": 23.88,
+    "rating": 1,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_018.html",
+    "url": "https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html",
+    "title": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+    "category": "Science Fiction",
+    "upc": "e30f54cea9b38190",
+    "price_gbp": 37.59,
+    "rating": 1,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_019.html",
+    "url": "https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html",
+    "title": "Libertarianism for Beginners",
+    "category": "Politics",
+    "upc": "a18a4f574854aced",
+    "price_gbp": 51.33,
+    "rating": 2,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_020.html",
+    "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+    "title": "It's Only the Himalayas",
+    "category": "Travel",
+    "upc": "a22124811bfa8350",
+    "price_gbp": 45.17,
+    "rating": 2,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_021.html",
+    "url": "https://books.toscrape.com/catalogue/in-her-wake_980/index.html",
+    "title": "In Her Wake",
+    "category": "Thriller",
+    "upc": "23356462d1320d61",
+    "price_gbp": 12.84,
+    "rating": 1,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_022.html",
+    "url": "https://books.toscrape.com/catalogue/how-music-works_979/index.html",
+    "title": "How Music Works",
+    "category": "Music",
+    "upc": "327f68a59745c102",
+    "price_gbp": 37.32,
+    "rating": 2,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_023.html",
+    "url": "https://books.toscrape.com/catalogue/foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978/index.html",
+    "title": "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",
+    "category": "Food and Drink",
+    "upc": "5674a18a29a43ced",
+    "price_gbp": 30.52,
+    "rating": 3,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_024.html",
+    "url": "https://books.toscrape.com/catalogue/chase-me-paris-nights-2_977/index.html",
+    "title": "Chase Me (Paris Nights #2)",
+    "category": "Romance",
+    "upc": "c2e46a2ee3b4a322",
+    "price_gbp": 25.27,
+    "rating": 5,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_025.html",
+    "url": "https://books.toscrape.com/catalogue/black-dust_976/index.html",
+    "title": "Black Dust",
+    "category": "Romance",
+    "upc": "00bfed9e18bb36f3",
+    "price_gbp": 34.53,
+    "rating": 5,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_026.html",
+    "url": "https://books.toscrape.com/catalogue/birdsong-a-story-in-pictures_975/index.html",
+    "title": "Birdsong: A Story in Pictures",
+    "category": "Childrens",
+    "upc": "9528d0948525bf5f",
+    "price_gbp": 54.64,
+    "rating": 3,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_027.html",
+    "url": "https://books.toscrape.com/catalogue/americas-cradle-of-quarterbacks-western-pennsylvanias-football-factory-from-johnny-unitas-to-joe-montana_974/index.html",
+    "title": "America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana",
+    "category": "Default",
+    "upc": "c7d160c2c0de586f",
+    "price_gbp": 22.5,
+    "rating": 3,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_028.html",
+    "url": "https://books.toscrape.com/catalogue/aladdin-and-his-wonderful-lamp_973/index.html",
+    "title": "Aladdin and His Wonderful Lamp",
+    "category": "Default",
+    "upc": "904208d6aa64b655",
+    "price_gbp": 53.13,
+    "rating": 3,
+    "in_stock": 19
+  },
+  {
+    "file": "data\\pages\\book_029.html",
+    "url": "https://books.toscrape.com/catalogue/worlds-elsewhere-journeys-around-shakespeares-globe_972/index.html",
+    "title": "Worlds Elsewhere: Journeys Around Shakespeare’s Globe",
+    "category": "Nonfiction",
+    "upc": "4c28def39d850cdf",
+    "price_gbp": 40.3,
+    "rating": 5,
+    "in_stock": 18
+  },
+  {
+    "file": "data\\pages\\book_030.html",
+    "url": "https://books.toscrape.com/catalogue/wall-and-piece_971/index.html",
+    "title": "Wall and Piece",
+    "category": "Art",
+    "upc": "ccd9ffa25efabdea",
+    "price_gbp": 44.18,
+    "rating": 4,
+    "in_stock": 18
+  }
+]
